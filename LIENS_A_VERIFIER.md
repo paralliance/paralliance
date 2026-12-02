@@ -1,11 +1,10 @@
-# Liens à vérifier (2026-11-01)
+# Liens à vérifier (2026-12-02)
 
-104 sites contrôlés, 3 à revoir.
+208 sites contrôlés, 2 à revoir.
 
 Ouvre chaque lien dans ton navigateur. S'il est mort ou suspect, vide la case « site » du club dans Supabase.
 
 | Club | Ville | Lien | Problème |
 |---|---|---|---|
-| Bayeux Football Club | Bayeux | https://bayeuxfc.fr/ | erreur 307 |
-| AS Cormelles Le Royal Tennis de Table | Cormelles le Royal | https://ascormellestt.com/ | le site ne répond pas |
-| Handisport Angers | Angers | https://www.handisport-angers.org | le site ne répond pas |
+| CA Lisieux Handball | Lisieux | http://cal-handball.com/ | le site ne répond pas |
+| Club Sportif Chaumontois | Chaumont-en-Vexin | https://www.cschaumontois.com | le site ne répond pas |
